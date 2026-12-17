@@ -1,0 +1,19 @@
+process:
+  id: ProcessRemoteTest
+  name: ProcessRemoteTest
+  description: ""
+  phases:
+    - phase:
+        id: Phase1
+        name: Phase1
+        description: ""
+        owners:
+          - account._account_all_users
+        depends-on: []
+        outputs: {}
+        activities:
+          - activity: RemoteActivityTest
+            id: RemoteActivityTest
+            name: RemoteActivityTest
+            description: ""
+            depends-on: []
