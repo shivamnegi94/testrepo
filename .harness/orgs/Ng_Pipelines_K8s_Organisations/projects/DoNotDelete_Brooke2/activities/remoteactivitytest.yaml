@@ -1,0 +1,47 @@
+activity:
+  description: ""
+  id: RemoteActivityTest
+  inputs: {}
+  name: RemoteActivityTest
+  outputs: {}
+  pipeline:
+    pipeline: Ng_Pipelines_K8s_Organisations/DoNotDelete_Brooke2/DEPLOYSERVICE
+    inputSet:
+      pipeline:
+        identifier: DEPLOYSERVICE
+        stages:
+          - stage:
+              identifier: s1
+              type: Deployment
+              spec:
+                service:
+                  serviceRef: ""
+                  serviceInputs: ""
+                environmentGroup:
+                  envGroupRef: ""
+                  deployToAll: ""
+                  environments: ""
+          - stage:
+              identifier: S2
+              type: Deployment
+              spec:
+                service:
+                  serviceRef: ""
+                  serviceInputs: ""
+                environment:
+                  environmentRef: ""
+                  environmentInputs: ""
+                  serviceOverrideInputs: ""
+                  infrastructureDefinitions: ""
+        variables:
+          - name: repo
+            type: String
+            value: ""
+          - name: varS12
+            type: String
+            value: ""
+    branch: ""
+    connectorRef: ""
+    parentEntityConnectorRef: ""
+    parentEntityRepoName: ""
+    repoIdentifier: ""
