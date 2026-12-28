@@ -1,5 +1,5 @@
 id: default
-name: Remote default
+name: Updated remote default
 description: Remote default blueprint input
 global:
   inputs: {}
