@@ -1,0 +1,7 @@
+process:
+  name: Blueprint consumer e2e-bp-copy-process-chRRAQaNCg
+  id: e2e-bp-copy-process-chRRAQaNCg
+  description: Process consuming a remote blueprint
+  blueprint:
+    ref: e2e-bp-copy-gOqcDBqKUu
+    version: v1
