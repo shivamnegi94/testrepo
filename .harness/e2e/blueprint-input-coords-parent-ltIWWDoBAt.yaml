@@ -1,0 +1,18 @@
+processBlueprint:
+  id: e2e-bp-input-coords-kWCjZDsQTJ
+  name: Coordinate parent
+  version: v1
+  description: Process Blueprint GitX E2E fixture
+  insert:
+    before: {}
+    after: {}
+  phases:
+    - id: phase1
+      name: Phase 1
+      insert:
+        before: {}
+        after: {}
+      activities:
+        - id: blueprint_gate
+          name: Blueprint fixed gate
+          activity: e2e-blueprint-act-ttnLUZoWOI
