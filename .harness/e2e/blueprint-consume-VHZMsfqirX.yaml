@@ -1,0 +1,19 @@
+processBlueprint:
+  id: e2e-bp-consume-PAxtXbDyMD
+  name: Feature only blueprint
+  version: v1
+  description: Process Blueprint GitX E2E fixture
+  insert:
+    before: {}
+    after: {}
+  phases:
+    - id: phase1
+      name: Phase 1
+      insert:
+        before: {}
+        after:
+          required: true
+      activities:
+        - id: blueprint_gate
+          name: Blueprint fixed gate
+          activity: e2e-blueprint-act-XhpeKQbnFH
