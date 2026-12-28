@@ -1,0 +1,11 @@
+id: default
+name: Base branch input
+description: Base branch input blueprint input
+global:
+  inputs: {}
+phases:
+  - id: phase1
+    inputs: {}
+    activities:
+      - id: blueprint_gate
+        with: {}
