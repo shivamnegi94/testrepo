@@ -1,0 +1,11 @@
+id: default
+name: Base inline input
+description: Base inline input blueprint input
+global:
+  inputs: {}
+phases:
+  - id: phase1
+    inputs: {}
+    activities:
+      - id: blueprint_gate
+        with: {}
