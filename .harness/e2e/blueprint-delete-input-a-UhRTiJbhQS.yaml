@@ -1,0 +1,11 @@
+id: input_a
+name: Delete input A
+description: Delete input A blueprint input
+global:
+  inputs: {}
+phases:
+  - id: phase1
+    inputs: {}
+    activities:
+      - id: blueprint_gate
+        with: {}
