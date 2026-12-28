@@ -1,0 +1,15 @@
+process:
+  name: Blueprint consumer e2e-bp-consumer-UVbaDcnoIv
+  id: e2e-bp-consumer-UVbaDcnoIv
+  description: Process consuming a remote blueprint
+  blueprint:
+    ref: e2e-bp-consume-gGNepNtOua
+    version: v1
+    phases:
+      phase1:
+        insert:
+          after:
+            activities:
+              - id: inserted_gate
+                name: Process inserted gate
+                activity: e2e-blueprint-act-sZfNtaiVMl
