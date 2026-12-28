@@ -1,5 +1,5 @@
 id: default
-name: Base branch input
+name: New branch input
 description: Base branch input blueprint input
 global:
   inputs: {}
